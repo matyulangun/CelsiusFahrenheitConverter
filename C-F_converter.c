@@ -2,8 +2,8 @@
 
 int main() {
 
-    double celsius;
-    double fahrenheit;
+    float celsius;
+    float fahrenheit;
     char select;
 
     printf("The Celsius-Fahrenheit and Fahrenheit-Celsius Converter\n");
@@ -20,15 +20,15 @@ int main() {
 
     if (select == 'B' || select == 'b') {
         printf("Enter Fahrenheit: ");
-        scanf("%lf", &fahrenheit);
+        scanf("%f", &fahrenheit);
         printf("--------------\n");
-        printf("%.2lfC\n", (fahrenheit - 32)*5/9);
+        printf("%.2fC\n", (fahrenheit - 32)*5/9);
 
     } else if (select == 'A' || select == 'a') {
         printf("Enter Celsius: ");
-        scanf("%lf", &celsius);
+        scanf("%f", &celsius);
         printf("--------------\n");
-        printf("%.2lfF\n", (celsius * 9/5)+32);
+        printf("%.2fF\n", (celsius * 9/5)+32);
 
     } else {
         printf("Error: Invalid Selection");
